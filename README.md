@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Last checked on 2026.12.02
+## Last checked on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -17,6 +17,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering**|Teng Wang et.al.|[2612.03164](https://arxiv.org/abs/2612.03164)|null|
+|**2026-12-02**|**CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting**|Yizhao Wang et.al.|[2612.03163](https://arxiv.org/abs/2612.03163)|null|
+|**2026-12-01**|**MCSP: Incorporating multi-view coherence and shape priors in diffusion models for tooth generation**|Yan Tian et.al.|[2612.02959](https://arxiv.org/abs/2612.02959)|null|
 |**2026-11-29**|**Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting**|Huibin Li et.al.|[2611.40152](https://arxiv.org/abs/2611.40152)|null|
 |**2026-11-28**|**SimpleTet - A Simple Tetrahedral Mesh Representation for Novel View Synthesis**|Patrik Beliansky et.al.|[2611.39165](https://arxiv.org/abs/2611.39165)|null|
 |**2026-11-27**|**WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors**|Akis Iochanas et.al.|[2611.38206](https://arxiv.org/abs/2611.38206)|null|
@@ -1637,7 +1640,7 @@
 |**2023-08-28**|**CLNeRF: Continual Learning Meets NeRF**|Zhipeng Cai et.al.|[2308.14816](http://arxiv.org/abs/2308.14816)|**[link](https://github.com/intellabs/clnerf)**|
 |**2023-08-26**|**InsertNeRF: Instilling Generalizability into NeRF with HyperNet Modules**|Yanqi Bao et.al.|[2308.13897](http://arxiv.org/abs/2308.13897)|**[link](https://github.com/bbbbby-99/insertnerf)**|
 
-<p align=right>(<a href=#last-checked-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#last-checked-on-20261203>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/AliTheFox86/nerf-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/AliTheFox86/nerf-arxiv-daily/graphs/contributors
