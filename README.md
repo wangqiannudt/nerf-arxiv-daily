@@ -17,6 +17,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang et.al.|[2612.45186](https://arxiv.org/abs/2612.45186)|null|
+|**2026-12-28**|**SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds**|Luis Denninger et.al.|[2612.45159](https://arxiv.org/abs/2612.45159)|null|
+|**2026-12-28**|**Structure over Appearance: Label-Efficient Pretraining for Neural Radiance Fields**|Kohsuke Ide et.al.|[2612.44466](https://arxiv.org/abs/2612.44466)|null|
+|**2026-12-26**|**TraNeRF: Fast Transmittance-Based Rendering of Neural Radiance Fields**|Mohammad Ali Moghimi et.al.|[2612.42674](https://arxiv.org/abs/2612.42674)|null|
 |**2026-12-23**|**Sampling by Target-Neighborhood Sensitivity for Accelerated Implicit Neural Representations**|Wei Zuo et.al.|[2612.38443](https://arxiv.org/abs/2612.38443)|null|
 |**2026-12-22**|**3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis**|Suhyeon Ha et.al.|[2612.37198](https://arxiv.org/abs/2612.37198)|null|
 |**2026-12-22**|**OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting**|Filippo Bartolucci et.al.|[2612.36625](https://arxiv.org/abs/2612.36625)|null|
