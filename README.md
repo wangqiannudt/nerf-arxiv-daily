@@ -17,6 +17,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Weight-Space 3D Object Localization on Real-World NeRFs**|Azeez Abdikarim et.al.|[2612.49149](https://arxiv.org/abs/2612.49149)|null|
 |**2026-12-30**|**Multi-Light Relightable Gaussian Splatting with Phong Reflectance from in-the-wild images**|Duy-Khanh Ngo et.al.|[2612.47945](https://arxiv.org/abs/2612.47945)|null|
 |**2026-12-29**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553](https://arxiv.org/abs/2612.47553)|null|
 |**2026-12-28**|**VDASplat: Feed-Forward Viewpoint-Guided Decoupled Adaptation and Rendering**|Zhijie Zheng et.al.|[2612.45778](https://arxiv.org/abs/2612.45778)|null|
